@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Capabilités par défaut pour Mistral Vibe","local":true,"windows":["main"],"permissions":["core:default","shell:allow-open","dialog:default",{"identifier":"shell:allow-execute","allow":[{"args":true,"cmd":"bash","name":"bash"}]}]}}

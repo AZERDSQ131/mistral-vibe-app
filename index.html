@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mistral Vibe</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Sidebar -->
+      <div id="sidebar">
+        <div id="logo-area">
+          <div id="logo">Mistral Vibe</div>
+        </div>
+
+        <button id="new-chat-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Nouveau chat
+        </button>
+
+        <div id="add-folder-wrap">
+          <button id="add-folder-btn" title="Nouveau projet">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            Nouveau projet
+          </button>
+        </div>
+
+        <div id="tree-scroll">
+          <div id="tree"></div>
+        </div>
+
+        <div id="sidebar-footer">
+          <div id="sidebar-stats"></div>
+        </div>
+      </div>
+
+      <!-- Main area -->
+      <div id="main">
+        <!-- Empty state -->
+        <div id="empty-state">
+          <div id="empty-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+          </div>
+          <h2>Bienvenue sur Mistral Vibe</h2>
+          <p>Sélectionnez un chat dans la barre latérale ou créez-en un nouveau.</p>
+          <button id="empty-new-btn">+ Nouveau chat</button>
+        </div>
+
+        <!-- Chat view -->
+        <div id="chat-view" class="hidden">
+          <div id="chat-header">
+            <div id="chat-header-title"></div>
+            <div id="chat-header-project">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span id="project-path"></span>
+            </div>
+          </div>
+          <div id="chat">
+            <div id="messages"></div>
+          </div>
+          <div id="input-area">
+            <div id="input-bar">
+              <textarea
+                id="prompt-input"
+                rows="1"
+                placeholder="Envoyer un message..."
+              ></textarea>
+              <button id="work-in-project-btn" class="hidden">Work in Project</button>
+              <button id="send-btn" disabled>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </div>
+            <div id="status-bar">
+              <span id="model-badge">mistral-medium-3.5</span>
+            </div>
+          <div id="mention-dropdown" class="hidden"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
